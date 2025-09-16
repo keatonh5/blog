@@ -7,7 +7,16 @@
 * {
     background: var(--black);
     color: var(--white);
-    font-size: 22px;
+}
+
+@media (max-width: 768px) {
+    body {
+        width: 100%;
+        font-size: 16px;
+    }
+     h1 {
+         font-size: 28px;
+     }
 }
 
 html {
@@ -16,10 +25,11 @@ html {
 }
 
 body {
-    max-width: 920px;
+    max-width: 768px;
     margin: 0 auto;
     padding: 2vw;
     font-family: "Terminus (TTF)", monospace;
+    font-size: 22px;
     height: 100dvh;
 }
 
