@@ -10,6 +10,11 @@
     font-size: 22px;
 }
 
+html {
+    line-height: 1.15;
+    --webkit-text-size-adjust: 100%;
+}
+
 body {
     max-width: 920px;
     margin: 0 auto;
