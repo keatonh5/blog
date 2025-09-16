@@ -1,0 +1,42 @@
+:root {
+    --black: #1c1d1d;
+    --white: #c9bfbf;
+    --red:   #cc241d;
+}
+
+* {
+    background: var(--black);
+    color: var(--white);
+    font-size: 22px;
+}
+
+body {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 2vw;
+    font-family: "Terminus (TTF)", monospace;
+    height: 100dvh;
+}
+
+div {
+    padding: 0vh, 2dvh;
+}
+
+h1 {
+    font-size: 34px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+hr {
+    border-color: var(--white);
+}
+
+a {
+    text-decoration: none;
+    color: var(--red);
+}
